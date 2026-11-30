@@ -19,7 +19,7 @@
     const pin = form.querySelector('#pin');
     const consent = form.querySelector('[data-consent]');
     if (pin) pin.addEventListener('input', () => {
-      pin.value = pin.value.replace(/\D/g, '').slice(0, 4);
+      pin.value = pin.value.replace(/\D/g, '').slice(0, 5);
       pin.setCustomValidity('');
     });
     if (consent) {
@@ -28,7 +28,7 @@
     }
     form.addEventListener('submit', event => {
       event.preventDefault();
-      if (pin) pin.setCustomValidity(/^\d{4}$/.test(pin.value) ? '' : 'Wpisz czterocyfrowy kod PIN otrzymany w SMS.');
+      if (pin) pin.setCustomValidity(/^\d{5}$/.test(pin.value) ? '' : 'Wpisz pięciocyfrowy kod PIN otrzymany w SMS.');
       if (!form.reportValidity()) return;
       // This is a navigation prototype. No PIN/phone/consent is serialized or stored.
       // Authentication and billing remain on the provider's supplied URL.

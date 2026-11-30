@@ -13,7 +13,9 @@ Everything is saved in the existing `itsai dot` folder. Original PNG/JPG referen
 
 ## Design
 
-The supplied hero is used unchanged, including its embedded title/logo and portrait strip. The orange/white landing keeps the reference's provider line, compact price under the button, consent checkbox, legal paragraphs and footer. Desktop uses two columns without a surrounding phone frame; mobile uses the original single-column composition. The button has a gentle glow/shine that respects reduced-motion preferences.
+The supplied hero is used unchanged, including its embedded title/logo and portrait strip. The orange/white landing keeps the reference's provider line, compact price under the button, consent checkbox on the first step only, legal paragraphs and footer. The first-step consent includes the additional Orange billing permission with a 70 PLN/month limit, following the updated reference. Desktop uses two columns without a surrounding phone frame; mobile uses the original single-column composition. The button has a gentle glow/shine that respects reduced-motion preferences.
+
+The footer/help-page logo uses the supplied `itsAI_logo.png` at its original quality, displayed at the existing 45px desktop / 37px mobile widths.
 
 Terms and the other footer pages use the original ItsAI help-page visual style: dark background, green links, top logo bar, menu, round back arrow, centered text and dark footer. Polish content and this offer's details are retained. All four footer items link to real local Polish pages. Return links lead to `landing.html` and preserve the PIN step when opened from there.
 
@@ -33,7 +35,7 @@ The complete navigation is **index.html (news) → advertising banner → landin
 
 `Dalej` on `landing.html` requires the unchecked consent box to be explicitly selected and opens `pin.html`.
 
-`Zamawiam i płacę` requires the PIN to have four digits and the consent box to be explicitly selected, then navigates to the supplied external URL. The placeholder 5647 is only an example, not a prefilled or accepted test PIN. No confirmation/success screen is simulated.
+`Zamawiam i płacę` requires a five-digit PIN, matching the updated reference, and has no checkbox. It then navigates to the supplied external URL. The placeholder 89210 is only an example, not a prefilled or accepted test PIN. No confirmation/success screen is simulated.
 
 **This local frontend does not request an SMS, authenticate a real PIN, bill a customer or prove activation.** It checks only the entered format. PIN, phone and consent values are not serialized into the redirect URL, logged or saved to browser storage. The form controls have no names, so the HTML fallback does not append these values either. The actual provider/Orange integration must supply real authentication, session continuity, consent evidence and billing. The live URL was not clicked or tested for purchase.
 

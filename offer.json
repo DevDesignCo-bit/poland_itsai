@@ -1,0 +1,19 @@
+{
+  "service": "ItsAI",
+  "price": "18,44",
+  "currency": "zł",
+  "period": "7 dni",
+  "provider": "NEXT MOVE DIGITAL LTD.",
+  "address": "2 Cresswell Gardens, Flat 3, London, SW5 0BJ, Wielka Brytania",
+  "company_number": "14906500",
+  "email": "support@nextmovedigital.com",
+  "phone_display": "800 00 7173",
+  "phone_uri": "+48800007173",
+  "stop_keyword": "STOP ITSAI",
+  "stop_shortcode": "80708",
+  "activation_url": "https://itsai-online.com/al/VQez5",
+  "content_url": "https://itsai-online.com/",
+  "orange_documents": "https://www.orange.pl/view/regulaminy_cenniki",
+  "orange_payments": "https://www.orange.pl/zobacz/plac-z-orange",
+  "orange_data": "https://www.orange.pl/mojedane"
+}
